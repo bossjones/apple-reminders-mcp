@@ -88,7 +88,7 @@
         "pdoc>=15.0.4",
         "pre-commit>=2.20.0",
         "pydocstyle>=6.3.0",
-        "pygments>=2.19.1",
+        "pygments>=2.20.0",
         "pyinspect>=0.1.0",
         "pyinstrument>=5.0.2",
         "pylint-per-file-ignores>=1.4.0",

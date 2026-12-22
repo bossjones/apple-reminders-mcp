@@ -84,7 +84,7 @@
         "nbconvert>=7.16.6",
         "nbqa>=1.9.1",
         "neoteroi-mkdocs>=1.1.2",
-        "notebook>=7.4.3",
+        "notebook>=7.6.3",
         "pdoc>=15.0.4",
         "pre-commit>=2.20.0",
         "pydocstyle>=6.3.0",
